@@ -45,6 +45,12 @@ const WORKBENCH_COMMANDS = {
         "Removes a saved personal playlist matching <span class='discord-inline-code'>name</span> from your profile.",
     },
     {
+      name: "/music playlist import",
+      args: ["name", "url"],
+      botReply:
+        "Imports an external public playlist from <span class='discord-inline-code'>url</span> directly into your personal library under your chosen <span class='discord-inline-code'>name</span>.",
+    },
+    {
       name: "/music seek",
       args: ["position"],
       botReply:
@@ -183,6 +189,24 @@ const WORKBENCH_COMMANDS = {
       args: ["action", "reason"],
       botReply:
         "Toggles emergency server raid lockdown. Setting <span class='discord-inline-code'>action</span> to enable pauses all server invites and elevates verification requirements.",
+    },
+    {
+      name: "/gatekeeper status",
+      args: [],
+      botReply:
+        "Displays the active Gatekeeper entry screening state and designated security alert channel for this server.",
+    },
+    {
+      name: "/gatekeeper config",
+      args: ["enabled", "channel"],
+      botReply:
+        "Enables or disables automatic Gatekeeper entry screening and sets the text <span class='discord-inline-code'>channel</span> for real-time security alerts.",
+    },
+    {
+      name: "/gatekeeper scan",
+      args: [],
+      botReply:
+        "Audits all members currently in the server against the official Discord Spammer badge and the reputation registry.",
     },
     {
       name: "/lock",
