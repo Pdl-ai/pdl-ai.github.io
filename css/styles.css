@@ -157,6 +157,33 @@ body::-webkit-scrollbar-thumb,
   color: rgba(245, 245, 247, 0.68);
   border-radius: 8px;
   transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+@media (max-width: 1023px) {
+  .nav-item {
+    padding: 6px 10px;
+    font-size: 0.76rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-wrapper,
+  .header-wrapper.scrolled {
+    padding: 10px 12px;
+  }
+
+  .header-shell {
+    padding: 8px 12px;
+    border-radius: 14px;
+  }
+
+  .santa-hat-badge {
+    top: -10px;
+    left: -5px;
+    width: 26px;
+    height: 20px;
+  }
 }
 
 .nav-item:hover,
@@ -663,12 +690,13 @@ body.holiday-motion-off .snowflake-spin {
 
 .christmas-garland {
   position: absolute;
-  left: 18px;
-  right: 18px;
+  left: 14px;
+  right: 14px;
   bottom: -21px;
   height: 22px;
   pointer-events: none;
-  overflow: visible;
+  overflow-x: hidden;
+  overflow-y: visible;
   transition: opacity 0.35s ease;
 }
 

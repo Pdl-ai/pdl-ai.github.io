@@ -1004,6 +1004,15 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         }
       });
+
+      mobileMenu.querySelectorAll("a").forEach((mobileLink) => {
+        mobileLink.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          if (menuIcon) {
+            menuIcon.setAttribute("d", "M4 6h16M4 12h16M4 18h16");
+          }
+        });
+      });
     }
   }
 
@@ -1159,13 +1168,13 @@ function initChristmasMotion() {
     scrollBoost = Math.min(delta * 0.08, 3.2);
   });
 
-  const toggleBtn = document.getElementById("holiday-toggle-btn");
-  if (toggleBtn) {
+  const toggleBtns = document.querySelectorAll(".holiday-toggle-toggle-js");
+  toggleBtns.forEach((toggleBtn) => {
     toggleBtn.addEventListener("click", () => {
       holidayActive = !holidayActive;
       if (holidayActive) {
         document.body.classList.remove("holiday-motion-off");
-        toggleBtn.classList.add("active");
+        toggleBtns.forEach((btn) => btn.classList.add("active"));
         for (let b = 0; b < 14; b = b + 1) {
           const burstFlake = createParticle(true);
           burstFlake.y = 70 + Math.random() * 40;
@@ -1178,8 +1187,8 @@ function initChristmasMotion() {
         }
       } else {
         document.body.classList.add("holiday-motion-off");
-        toggleBtn.classList.remove("active");
+        toggleBtns.forEach((btn) => btn.classList.remove("active"));
       }
     });
-  }
+  });
 }
