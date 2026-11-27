@@ -583,23 +583,64 @@ body.holiday-motion-off .santa-hat-badge {
 }
 
 .holiday-toggle-pill {
-  background: rgba(38, 38, 44, 0.85);
+  background-color: rgba(38, 38, 44, 0.85);
   border: 1px solid rgba(255, 255, 255, 0.12);
   box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+  color: rgba(245, 245, 247, 0.65);
   transition:
     background-color 0.25s ease,
     border-color 0.25s ease,
+    color 0.25s ease,
+    box-shadow 0.25s ease,
     transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .holiday-toggle-pill.active {
-  background: rgba(239, 68, 68, 0.16);
-  border-color: rgba(239, 68, 68, 0.42);
+  background-color: #1e2631;
+  background-image:
+    radial-gradient(circle at 14px 8px, rgba(255, 255, 255, 0.9) 1.2px, transparent 1.6px),
+    radial-gradient(circle at 42px 16px, rgba(248, 250, 252, 0.75) 1px, transparent 1.5px),
+    radial-gradient(circle at 68px 6px, rgba(255, 255, 255, 0.85) 1.3px, transparent 1.7px),
+    radial-gradient(circle at 28px 22px, rgba(241, 245, 249, 0.7) 1px, transparent 1.4px),
+    radial-gradient(circle at 82px 19px, rgba(255, 255, 255, 0.8) 1.1px, transparent 1.5px);
+  background-size: 92px 28px;
+  animation: pillSnowDrift 3.2s linear infinite;
+  border-color: rgba(248, 250, 252, 0.65);
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+  box-shadow:
+    inset 0 2px 0 0 rgba(248, 250, 252, 0.92),
+    0 4px 14px -3px rgba(248, 250, 252, 0.25);
+}
+
+.btn-snow-drift {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 7px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.holiday-toggle-pill.active .btn-snow-drift {
+  opacity: 0.95;
+}
+
+@keyframes pillSnowDrift {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 18px 28px;
+  }
 }
 
 .holiday-toggle-pill:hover {
   transform: translateY(-1px);
-  border-color: rgba(255, 255, 255, 0.22);
+  border-color: rgba(248, 250, 252, 0.85);
 }
 
 .snowflake-spin {
