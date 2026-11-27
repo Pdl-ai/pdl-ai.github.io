@@ -523,3 +523,173 @@ body::-webkit-scrollbar-thumb,
   clip-path: polygon(22% 0, 100% 0, 100% 100%, 0% 100%);
   margin-left: -3px;
 }
+
+/* Christmas / Holiday Motion Design */
+#christmas-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 45;
+  opacity: 1;
+  transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body.holiday-motion-off #christmas-snow-canvas,
+body.holiday-motion-off .christmas-garland,
+body.holiday-motion-off .macos-snow-cap,
+body.holiday-motion-off .santa-hat-badge {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.santa-hat-badge {
+  position: absolute;
+  top: -12px;
+  left: -7px;
+  width: 30px;
+  height: 23px;
+  z-index: 20;
+  pointer-events: none;
+  transform-origin: 45% 85%;
+  animation: santaHatBreeze 3.6s ease-in-out infinite;
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.55));
+  transition: opacity 0.35s ease;
+}
+
+.santa-pom {
+  transform-origin: 28.5px 6.8px;
+  animation: santaPomBounce 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes santaHatBreeze {
+  0%,
+  100% {
+    transform: rotate(-8deg) translateY(0);
+  }
+  50% {
+    transform: rotate(-1deg) translateY(-1.5px);
+  }
+}
+
+@keyframes santaPomBounce {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    transform: translateY(1.2px) scale(1.08);
+  }
+}
+
+.holiday-toggle-pill {
+  background: rgba(38, 38, 44, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.holiday-toggle-pill.active {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: rgba(239, 68, 68, 0.42);
+}
+
+.holiday-toggle-pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.snowflake-spin {
+  animation: slowSpin 9s linear infinite;
+}
+
+body.holiday-motion-off .snowflake-spin {
+  animation-play-state: paused;
+  opacity: 0.45;
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.christmas-garland {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: -21px;
+  height: 22px;
+  pointer-events: none;
+  overflow: visible;
+  transition: opacity 0.35s ease;
+}
+
+.garland-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.garland-wire {
+  stroke: rgba(255, 255, 255, 0.16);
+  stroke-width: 1.3;
+}
+
+.garland-bulb {
+  transform-box: fill-box;
+  transform-origin: center top;
+}
+
+.bulb-red circle {
+  fill: #ef4444;
+  filter: drop-shadow(0 0 7px rgba(239, 68, 68, 0.85));
+  animation: bulbTwinkle 2.4s ease-in-out infinite;
+}
+
+.bulb-gold circle {
+  fill: #fbbf24;
+  filter: drop-shadow(0 0 7px rgba(251, 191, 36, 0.85));
+  animation: bulbTwinkle 2.4s ease-in-out 0.6s infinite;
+}
+
+.bulb-emerald circle {
+  fill: #10b981;
+  filter: drop-shadow(0 0 7px rgba(16, 185, 129, 0.85));
+  animation: bulbTwinkle 2.4s ease-in-out 1.2s infinite;
+}
+
+.bulb-frost circle {
+  fill: #f8fafc;
+  filter: drop-shadow(0 0 7px rgba(248, 250, 252, 0.85));
+  animation: bulbTwinkle 2.4s ease-in-out 1.8s infinite;
+}
+
+@keyframes bulbTwinkle {
+  0%,
+  100% {
+    opacity: 0.48;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.macos-snow-cap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 15px;
+  z-index: 25;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.25));
+  transition: opacity 0.35s ease;
+}
