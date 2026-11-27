@@ -206,7 +206,7 @@ const WORKBENCH_COMMANDS = {
       name: "/gatekeeper scan",
       args: [],
       botReply:
-        "Audits all members currently in the server against the official Discord Spammer badge and the reputation registry.",
+        "Audits all members currently in the server to uncover known scammers, spammers, and suspicious accounts.",
     },
     {
       name: "/lock",
@@ -757,21 +757,54 @@ function initVisualEffects() {
     });
   });
 
-  // Capabilities macOS windows staggered scroll reveal
-  gsap.utils.toArray("#features .spotlight-card").forEach((card, index) => {
-    gsap.from(card, {
+  // Capabilities macOS stages and internal pillars fluid scroll reveal
+  gsap.utils.toArray("#features .capability-stage").forEach((stage) => {
+    gsap.from(stage, {
       opacity: 0,
-      y: 48,
-      scale: 0.95,
-      duration: 0.9,
-      delay: (index % 2) * 0.1,
+      y: 56,
+      scale: 0.96,
+      duration: 0.95,
       ease: "expo.out",
       scrollTrigger: {
-        trigger: card,
-        start: "top 88%",
+        trigger: stage,
+        start: "top 86%",
         toggleActions: "play none none reverse",
       },
     });
+
+    const intro = stage.querySelector(".capability-intro");
+    if (intro) {
+      gsap.from(intro, {
+        opacity: 0,
+        x: -24,
+        duration: 0.85,
+        delay: 0.1,
+        ease: "expo.out",
+        scrollTrigger: {
+          trigger: stage,
+          start: "top 84%",
+          toggleActions: "play none none reverse",
+        },
+      });
+    }
+
+    const pillars = stage.querySelectorAll(".feature-pillar");
+    if (pillars.length > 0) {
+      gsap.from(pillars, {
+        opacity: 0,
+        x: 28,
+        y: 16,
+        duration: 0.75,
+        stagger: 0.12,
+        delay: 0.15,
+        ease: "expo.out",
+        scrollTrigger: {
+          trigger: stage,
+          start: "top 82%",
+          toggleActions: "play none none reverse",
+        },
+      });
+    }
   });
 
   // Slash Commands studio scroll reveal
