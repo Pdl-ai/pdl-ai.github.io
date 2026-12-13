@@ -1,0 +1,229 @@
+/* Glass Surface Cards */
+.spotlight-card {
+  position: relative;
+  background: rgba(22, 22, 26, 0.88);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  backdrop-filter: saturate(180%) blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12),
+    0 22px 48px -14px rgba(0, 0, 0, 0.78);
+  border-radius: 18px;
+  overflow: hidden;
+  will-change: transform, opacity;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.spotlight-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.15),
+    0 30px 60px -16px rgba(0, 0, 0, 0.88);
+}
+
+/* Inset Group Well */
+.macos-well {
+  background: rgba(12, 12, 15, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* macOS Squircle App Icon */
+.macos-squircle-icon {
+  border-radius: 13px;
+  position: relative;
+  box-shadow:
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.38),
+    inset 0 -1px 1px 0 rgba(0, 0, 0, 0.28),
+    0 8px 18px -4px rgba(0, 0, 0, 0.55);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.spotlight-card:hover .macos-squircle-icon {
+  transform: scale(1.06);
+}
+
+.macos-squircle-sm {
+  border-radius: 8px;
+  position: relative;
+  box-shadow:
+    inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -1px 0.5px 0 rgba(0, 0, 0, 0.25),
+    0 4px 10px -2px rgba(0, 0, 0, 0.45);
+}
+
+/* Badges and Pills */
+.app-tag {
+  background: #5865f2;
+  color: #ffffff;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 2px 5px;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.discord-inline-code {
+  background: #1e1f22;
+  color: #f2f3f5;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "SF Mono", "JetBrains Mono", Menlo, monospace;
+  font-size: 0.82rem;
+}
+
+/* macOS Segmented Switcher */
+.macos-segmented {
+  background: rgba(118, 118, 128, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.4);
+  border-radius: 12px;
+  padding: 3px;
+}
+
+.workbench-cat-btn {
+  border-radius: 9px;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.workbench-cat-btn.active {
+  background: #ef4444;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.25),
+    0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* macOS Spotlight / Sidebar Slash Command List */
+.slash-item {
+  background: rgba(24, 24, 29, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.07),
+    0 6px 16px -6px rgba(0, 0, 0, 0.5);
+  border-radius: 11px;
+  padding: 9px 13px;
+  width: 100%;
+  text-align: left;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  cursor: pointer;
+}
+
+.slash-item:hover {
+  background: rgba(36, 36, 42, 0.92);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.slash-item.active {
+  background: #ef4444;
+  border-color: #ef4444;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.26),
+    0 8px 20px -6px rgba(239, 68, 68, 0.45);
+}
+
+/* Discord for macOS Window Surface */
+.discord-chat-window {
+  background: #313338;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12),
+    0 26px 56px -14px rgba(0, 0, 0, 0.82);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.discord-chat-header {
+  background: #232428;
+  border-bottom: 1px solid #1e1f22;
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+.discord-chat-input {
+  background: #383a40;
+  border-radius: 8px;
+}
+
+.discord-reply-spine {
+  position: relative;
+  padding-left: 28px;
+}
+
+.discord-reply-spine::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 8px;
+  width: 11px;
+  height: 12px;
+  border-left: 2px solid #4e5058;
+  border-top: 2px solid #4e5058;
+  border-top-left-radius: 6px;
+}
+
+/* macOS Solid Red 500 Push Button */
+.btn-red-500 {
+  background-color: #ef4444;
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.28),
+    0 6px 18px -4px rgba(239, 68, 68, 0.45);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+}
+
+.btn-red-500:hover {
+  background-color: #dc2626;
+  transform: translateY(-1px);
+}
+
+/* macOS Secondary Push Button */
+.macos-btn-secondary {
+  background: rgba(38, 38, 44, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.14),
+    0 6px 16px -4px rgba(0, 0, 0, 0.5);
+  transition: background-color 0.2s ease, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.macos-btn-secondary:hover {
+  background: rgba(50, 50, 58, 0.92);
+  transform: translateY(-1px);
+}
+
+/* Discord Voice Channel User Limit Pill */
+.voice-limit-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  overflow: hidden;
+  background-color: #1e1f22;
+  border: 1px solid #2b2d31;
+  font-family: "SF Mono", "JetBrains Mono", Menlo, monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #949ba4;
+  font-variant-numeric: tabular-nums;
+}
+
+.voice-limit-current {
+  padding: 4px 6px 4px 8px;
+  background-color: #1e1f22;
+}
+
+.voice-limit-max {
+  padding: 4px 8px 4px 9px;
+  background-color: #2b2d31;
+  clip-path: polygon(22% 0, 100% 0, 100% 100%, 0% 100%);
+  margin-left: -3px;
+}

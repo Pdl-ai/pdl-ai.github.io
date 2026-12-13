@@ -1,0 +1,51 @@
+/* Seamless Right-to-Left Infinite Community Reviews Marquee */
+.reviews-marquee-viewport {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 8px 0 14px;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000000 7%, #000000 93%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000000 7%, #000000 93%, transparent 100%);
+}
+
+.reviews-marquee-track {
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+  width: max-content;
+  will-change: transform;
+  animation: reviewsMarqueeRtl var(--reviews-duration, 28s) linear infinite;
+}
+
+.reviews-marquee-viewport:hover .reviews-marquee-track {
+  animation-play-state: paused;
+}
+
+.review-marquee-card {
+  width: 360px;
+  flex-shrink: 0;
+}
+
+@keyframes reviewsMarqueeRtl {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@media (max-width: 640px) {
+  .reviews-marquee-viewport {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000000 4%, #000000 96%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, #000000 4%, #000000 96%, transparent 100%);
+  }
+
+  .reviews-marquee-track {
+    gap: 16px;
+  }
+
+  .review-marquee-card {
+    width: 300px;
+  }
+}

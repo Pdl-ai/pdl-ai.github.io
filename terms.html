@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Use - Pdl.ai</title>
+    <link rel="icon" type="image/gif" href="./assets/icones/dancing-pdl.gif" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta content="#ef4444" name="theme-color" />
+    <meta name="title" content="Terms of Use - Pdl.ai" />
+    <meta
+      name="description"
+      content="Review the General Terms of Use governing the Pdl.ai website and Discord bot services."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body class="subtle-noise selection:bg-red-500 selection:text-white" data-page="terms">
+    <!-- Preloader -->
+    <div id="loader">
+      <div class="relative flex items-center justify-center">
+        <div class="w-16 h-16 border-2 border-red-500/20 border-t-red-500 rounded-full animate-spin"></div>
+        <img
+          src="assets/icones/dancing-pdl.gif"
+          alt="Pdl.ai"
+          class="w-10 h-10 rounded-full absolute"
+        />
+      </div>
+    </div>
+
+    <!-- Christmas Interactive Snowfall Motion Canvas -->
+    <canvas id="christmas-snow-canvas" aria-hidden="true"></canvas>
+
+    <!-- macOS Translucent Floating Header -->
+    <header id="main-header" class="header-wrapper">
+      <div class="header-shell relative">
+        <div class="flex items-center justify-between">
+          <!-- Brand with Animated Vector Santa Hat -->
+          <a href="./index.html#hero" class="flex items-center gap-3 group">
+            <div class="relative">
+              <svg
+                class="santa-hat-badge"
+                viewBox="0 0 36 28"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 20C7.5 10.5 15.5 4 26.5 5.5C24.5 10.2 22.8 14.5 23 20H5Z"
+                  fill="#ef4444"
+                />
+                <path
+                  d="M11 19.5C13 12.5 18.2 7.5 26.5 5.5C24.6 9.8 23.1 14.2 23 19.5H11Z"
+                  fill="#dc2626"
+                  fill-opacity="0.55"
+                />
+                <rect
+                  x="3"
+                  y="18.2"
+                  width="22"
+                  height="5.2"
+                  rx="2.6"
+                  fill="#f8fafc"
+                />
+                <circle
+                  class="santa-pom"
+                  cx="28.5"
+                  cy="6.8"
+                  r="3.6"
+                  fill="#f8fafc"
+                />
+              </svg>
+              <img
+                src="assets/icones/dancing-pdl.gif"
+                alt="Pdl.ai"
+                class="w-9 h-9 rounded-xl object-cover macos-squircle-icon"
+              />
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 ring-2 ring-[#16161a] absolute -bottom-0.5 -right-0.5"></span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-lg font-extrabold tracking-tight text-white">Pdl.ai</span>
+              <span class="app-tag">
+                <svg class="w-2.5 h-2.5" viewBox="0 0 16 16" fill="currentColor">
+                  <path d="M7.4 11.17 4 8.62l1-1.17 2.26 1.7 4.14-4.15 1.14 1.14-5.14 5.03Z" />
+                </svg>
+                APP
+              </span>
+            </div>
+          </a>
+
+          <!-- macOS Segmented Navigation Track -->
+          <nav id="nav-track" class="hidden md:flex nav-links-track">
+            <div id="nav-indicator" class="nav-pill-indicator"></div>
+            <a href="./index.html#hero" class="nav-item">Overview</a>
+            <a href="./index.html#features" class="nav-item">Capabilities</a>
+            <a href="./index.html#commands" class="nav-item">Commands</a>
+            <a href="./index.html#testimonials" class="nav-item">Reviews</a>
+            <a href="./index.html#demos" class="nav-item">Demos</a>
+          </nav>
+
+          <!-- CTA and Holiday Motion Toggle -->
+          <div class="hidden md:flex items-center gap-2 lg:gap-2.5 shrink-0">
+            <button
+              id="holiday-toggle-btn"
+              type="button"
+              title="Toggle Winter Motion"
+              class="holiday-toggle-toggle-js holiday-toggle-pill active relative overflow-hidden px-2.5 lg:px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 text-white"
+            >
+              <svg class="btn-snow-drift" viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 12 H120 V5 Q102 10 85 5 T48 7 T18 4 T0 7 Z" fill="#f8fafc" />
+              </svg>
+              <svg class="w-3.5 h-3.5 snowflake-spin relative z-10 text-white shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/>
+                <circle cx="12" cy="12" r="2.2"/>
+              </svg>
+              <span class="hidden lg:inline relative z-10">Winter</span>
+            </button>
+
+            <a
+              id="header-dashboard-link"
+              href="#"
+              class="dashboard-link btn-red-500 px-3 lg:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-2 shrink-0"
+            >
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="9" rx="1.5" />
+                <rect x="14" y="3" width="7" height="5" rx="1.5" />
+                <rect x="14" y="12" width="7" height="9" rx="1.5" />
+                <rect x="3" y="16" width="7" height="5" rx="1.5" />
+              </svg>
+              <span>Dashboard</span>
+            </a>
+          </div>
+
+          <!-- Mobile Controls -->
+          <div class="flex md:hidden items-center gap-2 shrink-0">
+            <button
+              id="holiday-toggle-btn-mobile"
+              type="button"
+              title="Toggle Winter Motion"
+              class="holiday-toggle-toggle-js holiday-toggle-pill active relative overflow-hidden px-2.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 text-white"
+            >
+              <svg class="btn-snow-drift" viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0 12 H120 V5 Q102 10 85 5 T48 7 T18 4 T0 7 Z" fill="#f8fafc" />
+              </svg>
+              <svg class="w-4 h-4 snowflake-spin relative z-10 text-white shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/>
+                <circle cx="12" cy="12" r="2.2"/>
+              </svg>
+              <span class="hidden xs:inline relative z-10">Winter</span>
+            </button>
+
+            <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="text-white p-2 rounded-xl bg-white/5 border border-white/10">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path class="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Animated Festive Garland Lights -->
+        <div id="christmas-garland" class="christmas-garland" aria-hidden="true">
+          <svg class="garland-svg" viewBox="0 0 960 28" preserveAspectRatio="xMidYMin slice">
+            <path class="garland-wire" d="M0 2 Q 80 18 160 2 T 320 2 T 480 2 T 640 2 T 800 2 T 960 2" fill="none" />
+            <g class="garland-bulb bulb-red" transform="translate(80, 11)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-gold" transform="translate(160, 4)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-emerald" transform="translate(240, 11)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-frost" transform="translate(320, 4)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-red" transform="translate(400, 11)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-gold" transform="translate(480, 4)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-emerald" transform="translate(560, 11)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-frost" transform="translate(640, 4)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-red" transform="translate(720, 11)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-gold" transform="translate(800, 4)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+            <g class="garland-bulb bulb-emerald" transform="translate(880, 11)"><rect x="-2" y="-3" width="4" height="3" rx="1" fill="#3f3f46" /><circle cx="0" cy="4" r="4.2" /></g>
+          </svg>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden pt-3">
+          <div class="p-2 space-y-1 bg-[#141418] border border-white/10 rounded-xl">
+            <a href="./index.html#hero" class="block px-3 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/5">Overview</a>
+            <a href="./index.html#features" class="block px-3 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/5">Capabilities</a>
+            <a href="./index.html#commands" class="block px-3 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/5">Commands</a>
+            <a href="./index.html#testimonials" class="block px-3 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/5">Reviews</a>
+            <a href="./index.html#demos" class="block px-3 py-2 rounded-lg text-sm font-medium text-white/80 hover:text-white hover:bg-white/5">Demos</a>
+            <div class="pt-2">
+              <a
+                href="#"
+                class="dashboard-link block text-center btn-red-500 py-2.5 rounded-xl text-sm font-bold"
+              >
+                Dashboard
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- TERMS OF USE CONTENT MOUNT -->
+    <main id="legal-root" class="min-h-screen">
+      <!-- Populated dynamically from js/data/terms.data.js -->
+    </main>
+
+    <!-- STRUCTURED MULTI-COLUMN FOOTER -->
+    <footer id="site-footer" class="macos-footer pt-16 pb-10">
+      <!-- Populated dynamically from js/data/footer.data.js -->
+    </footer>
+
+    <!-- Modular Application Scripts -->
+    <script src="js/config.js"></script>
+    <script src="js/data/terms.data.js"></script>
+    <script src="js/data/footer.data.js"></script>
+    <script src="js/data/context-menu.data.js"></script>
+    <script src="js/modules/header.js"></script>
+    <script src="js/modules/legal.js"></script>
+    <script src="js/modules/footer.js"></script>
+    <script src="js/modules/holiday.js"></script>
+    <script src="js/modules/context-menu.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
