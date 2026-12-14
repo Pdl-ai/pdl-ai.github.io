@@ -21,7 +21,7 @@
     // Centralized URLs used across header, hero, demos, footer, and legal pages
     URLS: {
       SITE: "https://ai.pcpdl.live",
-      DASHBOARD: "https://boxhub.paxiz.org",
+      DASHBOARD: "https://pdlai.paxiz.org ",
       SUPPORT_INVITE: "https://discord.gg/EQFKkB3SzB",
       GITHUB_ORG: "https://github.com/Pdl-ai",
       GITHUB_REPO: "https://github.com/Pdl-ai/pdl-ai.github.io",
