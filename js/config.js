@@ -21,7 +21,7 @@
     // Centralized URLs used across header, hero, demos, footer, and legal pages
     URLS: {
       SITE: "https://ai.pcpdl.live",
-      DASHBOARD: "https://pdlai.paxiz.org ",
+      DASHBOARD: "https://pdlai.paxiz.org",
       SUPPORT_INVITE: "https://discord.gg/EQFKkB3SzB",
       GITHUB_ORG: "https://github.com/Pdl-ai",
       GITHUB_REPO: "https://github.com/Pdl-ai/pdl-ai.github.io",
@@ -47,14 +47,18 @@
     return oauthUrl.toString();
   };
 
-  function applyLinkTargets(selector, url) {
+  function applyLinkTargets(selector, url, openInNewTab) {
     if (!url) {
       return;
     }
-    const isExternal = url.startsWith("http://") || url.startsWith("https://");
+    const cleanUrl = url.trim();
+    const isExternal =
+      cleanUrl.startsWith("http://") || cleanUrl.startsWith("https://");
+    const useNewTab = openInNewTab === false ? false : isExternal;
+
     document.querySelectorAll(selector).forEach((link) => {
-      link.setAttribute("href", url);
-      if (isExternal) {
+      link.setAttribute("href", cleanUrl);
+      if (useNewTab) {
         link.setAttribute("target", "_blank");
         link.setAttribute("rel", "noopener noreferrer");
       } else {
@@ -71,12 +75,12 @@
     const cfg = window.PdlApp.CONFIG;
     const urls = cfg.URLS || {};
 
-    applyLinkTargets(".bot-invite-link", window.PdlApp.getBotInviteUrl());
-    applyLinkTargets(".dashboard-link", urls.DASHBOARD);
-    applyLinkTargets(".support-invite-link", urls.SUPPORT_INVITE);
-    applyLinkTargets(".github-link", urls.GITHUB_REPO);
-    applyLinkTargets(".github-org-link", urls.GITHUB_ORG);
-    applyLinkTargets(".privacy-link", urls.PRIVACY_PAGE);
-    applyLinkTargets(".terms-link", urls.TERMS_PAGE);
+    applyLinkTargets(".bot-invite-link", window.PdlApp.getBotInviteUrl(), true);
+    applyLinkTargets(".dashboard-link", urls.DASHBOARD, false);
+    applyLinkTargets(".support-invite-link", urls.SUPPORT_INVITE, true);
+    applyLinkTargets(".github-link", urls.GITHUB_REPO, true);
+    applyLinkTargets(".github-org-link", urls.GITHUB_ORG, true);
+    applyLinkTargets(".privacy-link", urls.PRIVACY_PAGE, false);
+    applyLinkTargets(".terms-link", urls.TERMS_PAGE, false);
   };
 })();
