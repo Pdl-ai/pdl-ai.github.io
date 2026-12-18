@@ -343,9 +343,9 @@
       },
       {
         name: "/help",
-        args: [],
+        args: ["command"],
         botReply:
-          "Opens the interactive help menu inside Discord where you can browse all commands, AI conversation tips, music controls, and security features.",
+          "Opens the interactive help menu inside Discord where you can browse all commands, AI conversation tips, music controls, and security features. And use <span class='discord-inline-code'>command</span> to see the details of a command.",
       },
       {
         name: "/profile",
