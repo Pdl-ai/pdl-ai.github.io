@@ -4,7 +4,7 @@
   const cfg = window.PdlApp.CONFIG || {};
   const urls = cfg.URLS || {};
   const brandName = cfg.BRAND_NAME || "Pdl.ai";
-  const version = cfg.BOT_VERSION || "v.3.2.2";
+  const version = cfg.BOT_VERSION || "v.3.3.0";
   const supportUrl = urls.SUPPORT_INVITE || "#";
   const githubUrl = urls.GITHUB_REPO || "#";
   const privacyUrl = urls.PRIVACY_PAGE || "./privacy.html";

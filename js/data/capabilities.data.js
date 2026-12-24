@@ -8,7 +8,7 @@
       title: "Scam Shield",
       themeClass: "",
       description:
-        "Standard bots only block obvious text links, letting fake Nitro, Steam, and celebrity giveaway screenshots slip right through. Scam Shield catches visual scams, disguised links, and sudden raid waves the moment they hit your channels.",
+        "Standard bots only block obvious text links, letting fake Nitro, Steam, and celebrity giveaway screenshots slip right through. Scam Shield deploys one-click native Discord AutoMod rules, catches visual scams and disguised links in real time, and triggers emergency raid lockdown whenever an attack hits.",
       visualHtml: `
         <div class="feature-scene">
           <div class="feature-orbit-ring"></div>

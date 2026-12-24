@@ -8,10 +8,10 @@
    */
   window.PdlApp.CONFIG = {
     BRAND_NAME: "Pdl.ai",
-    BOT_VERSION: "v.3.2.3",
+    BOT_VERSION: "v.3.3.0",
     BOT_CLIENT_ID: "1294035883309142026",
     BOT_OAUTH_SCOPES: "bot applications.commands",
-    BOT_OAUTH_PERMISSIONS: "8",
+    BOT_OAUTH_PERMISSIONS: "1374678281399",
 
     // Legal and operator metadata shared by Privacy Policy and Terms of Use
     OWNER_NAME: "Nythique and the Pdl.ai development team",

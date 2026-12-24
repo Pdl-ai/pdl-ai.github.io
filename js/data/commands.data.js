@@ -68,16 +68,58 @@
           "Audits all members currently in the server to uncover known scammers, spammers, and suspicious accounts.",
       },
       {
+        name: "/automod setup",
+        args: ["log-channel", "exempt-role"],
+        botReply:
+          "Deploys or updates six default native Discord AutoMod protection rules covering spam, mention raids, fake Discord and Steam links, IP grabbers, and webhook leaks. Optionally set a <span class='discord-inline-code'>log-channel</span> and an <span class='discord-inline-code'>exempt-role</span>.",
+      },
+      {
+        name: "/automod status",
+        args: [],
+        botReply:
+          "Displays all active native Discord AutoMod rules on your server along with live rule quota usage.",
+      },
+      {
+        name: "/automod toggle",
+        args: ["rule", "enabled"],
+        botReply:
+          "Enables or disables an individual server AutoMod <span class='discord-inline-code'>rule</span> chosen via live autocomplete using <span class='discord-inline-code'>enabled</span>.",
+      },
+      {
+        name: "/automod delete",
+        args: ["rule"],
+        botReply:
+          "Removes a specific native Discord AutoMod <span class='discord-inline-code'>rule</span> from your server using live autocomplete.",
+      },
+      {
+        name: "/raidmode enable",
+        args: ["duration", "dms", "reason"],
+        botReply:
+          "Activates emergency server raid lockdown by pausing invites, optionally pausing non-friend direct messages via <span class='discord-inline-code'>dms</span>, and elevating server verification for the chosen <span class='discord-inline-code'>duration</span>.",
+      },
+      {
+        name: "/raidmode disable",
+        args: ["reason"],
+        botReply:
+          "Lifts active emergency raid lockdown, reopens invites and direct messages, and automatically restores your previous verification level with an optional <span class='discord-inline-code'>reason</span>.",
+      },
+      {
+        name: "/raidmode status",
+        args: [],
+        botReply:
+          "Displays the current emergency raid lockdown state, active invite or DM pause timers, and server verification level.",
+      },
+      {
         name: "/checkurl",
         args: ["url"],
         botReply:
           "Scans any web address or domain passed in <span class='discord-inline-code'>url</span> on demand to detect phishing, malware, or scam threats.",
       },
       {
-        name: "/raidmode",
-        args: ["action", "reason"],
+        name: "/settings",
+        args: [],
         botReply:
-          "Toggles emergency server raid lockdown. Setting <span class='discord-inline-code'>action</span> to enable pauses all server invites and elevates verification requirements.",
+          "Opens the server configuration panel for administrators to choose authorized AI chat channels, Anti-Scam monitored channels, alert logs, and automatic sanctions.",
       },
     ],
     ai: [
@@ -299,9 +341,9 @@
     tickets: [
       {
         name: "/ticket setup",
-        args: ["channel", "category", "role", "logs"],
+        args: ["channel"],
         botReply:
-          "Installs the interactive support ticket creation panel in <span class='discord-inline-code'>channel</span> and links your ticket <span class='discord-inline-code'>category</span>, staff <span class='discord-inline-code'>role</span>, and audit <span class='discord-inline-code'>logs</span>.",
+          "Installs the interactive support ticket creation panel in the selected <span class='discord-inline-code'>channel</span> or the current channel while preserving your existing ticket settings.",
       },
       {
         name: "/ticket config",
@@ -336,16 +378,10 @@
     ],
     general: [
       {
-        name: "/settings",
-        args: [],
-        botReply:
-          "Opens the server configuration panel for administrators to choose authorized AI chat channels, Anti-Scam monitored channels, alert logs, and automatic sanctions.",
-      },
-      {
         name: "/help",
         args: ["command"],
         botReply:
-          "Opens the interactive help menu inside Discord where you can browse all commands, AI conversation tips, music controls, and security features. And use <span class='discord-inline-code'>command</span> to see the details of a command.",
+          "Opens the interactive six-category Help Center inside Discord, or pass a specific <span class='discord-inline-code'>command</span> with autocomplete to inspect its exact usage and required permissions.",
       },
       {
         name: "/profile",
